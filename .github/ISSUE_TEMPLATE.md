@@ -1,29 +1,32 @@
-# Latest 15 Papers - December 25, 2026
+# Latest 15 Papers - December 26, 2026
 
 Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstruction-DailyArXiv) for a better reading experience and more papers.
 
 ## 3D reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456v1)** | 2026-12-24 | homepage https://h-embodvis.github.io/Uspace/ , code https://github.com/H-EmbodVis/Uspace |
+| **[AutoRecon: Automated 3D Object Discovery and Reconstruction](https://arxiv.org/abs/2305.08810v2)** | 2026-12-24 | Accepted to CVPR 2023 (Highlight). Project page: https://zju3dv.github.io/autorecon v2: Corrected the mean Boundary IoU for AutoRecon on DTU in Table 3 from 0.877 to 0.708. The method ranking and conclusions are unchanged |
+| **[SpatialTrackerV2: 3D Point Tracking Made Easy](https://arxiv.org/abs/2507.12462v3)** | 2026-12-24 | International Conference on Computer Vision, ICCV 2025. Huggingface Demo: https://huggingface.co/spaces/Yuxihenry/SpatialTrackerV2, Code: https://github.com/henry123-boy/SpaTrackerV2; v3: Fixed 3 Table 1 means, aligned SceneTracker cols/highlights, grounded abstract gains &amp; 55.4x runtime, fixed Sec. 4.1 numbers, removed dangling depth-ablation text, fixed 5 citation keys &amp; comments |
+| **[AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping](https://arxiv.org/abs/2612.41073v1)** | 2026-12-24 |  |
+| **[SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos](https://arxiv.org/abs/2612.40950v1)** | 2026-12-24 | 14 pages, 8 figures |
+| **[PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.40650v1)** | 2026-12-24 |  |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
+| **[From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes](https://arxiv.org/abs/2509.17789v2)** | 2026-12-24 | 18 pages, 14 figures, 9 tables. Code and dataset: https://github.com/edhuang1/R-Splatting |
 | **[RISE: Reconstructing Interactive 3D Scene from a Single Image](https://arxiv.org/abs/2612.38588v1)** | 2026-12-23 | Accepted by SIGGRAPH Asia 2026 (Conference Papers). Project Page: https://katted8.github.io/RISE/ |
 | **[GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction](https://arxiv.org/abs/2612.38240v1)** | 2026-12-23 |  |
 | **[GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction](https://arxiv.org/abs/2612.22227v2)** | 2026-12-23 |  |
 | **[Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691v1)** | 2026-12-22 |  |
 | **[CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy](https://arxiv.org/abs/2612.37408v1)** | 2026-12-22 | Accepted at ICLR 2027 |
-| **[Prompting Depth Anything for 4K Resolution Accurate Metric Depth Estimation](https://arxiv.org/abs/2412.14015v5)** | 2026-12-22 | CVPR 2025; Project page: https://PromptDA.github.io/ |
-| **[SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting](https://arxiv.org/abs/2606.27223v4)** | 2026-12-22 | 21 pages, 16 figures, 12 tables. Published in ISPRS Journal of Photogrammetry and Remote Sensing |
-| **[Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.37177v1)** | 2026-12-22 |  |
-| **[NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption](https://arxiv.org/abs/2612.29914v2)** | 2026-12-22 | 83 pages. Project page and video demos: https://neurocrispr.github.io/ |
-| **[VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction](https://arxiv.org/abs/2612.36944v1)** | 2026-12-22 | 17 pages, 15 figures, 7 tables, including supplementary material. Heyue Qian and Jinhao You contributed equally. Jinhao You and Junwei Li are the corresponding authors |
-| **[Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map](https://arxiv.org/abs/2612.36778v1)** | 2026-12-22 | Project page: https://spacetime-vision-robotics-laboratory.github.io/navigate-on-the-fly/ |
-| **[Learning a Spatial Memory Codec for Video World Models](https://arxiv.org/abs/2612.36761v1)** | 2026-12-22 | Accepted to ICLR 2027. Project page: https://aslyansky-m.github.io/spatial-memory-codec/ |
-| **[TopTree: Generating 3D Tree Models from Aerial Images](https://arxiv.org/abs/2612.36617v1)** | 2026-12-22 |  |
-| **[SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction](https://arxiv.org/abs/2612.36188v1)** | 2026-12-22 |  |
-| **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 
 ## 三维重建
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -33,11 +36,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## multi-view stereo
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[DPG-MVS: Decoupled Plane-Graph Propagation for Aerial Multi-View Stereo](https://arxiv.org/abs/2612.36711v1)** | 2026-12-22 | Supplementary material included |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
@@ -48,13 +53,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[WebSfM: photogrammetry in a browser tab](https://arxiv.org/abs/2612.31255v1)** | 2026-12-18 | 20 pages, 5 figures, 12 tables. Code: https://github.com/fdahle/websfm ; Live app: https://websfm.app/v/1.0.0/ |
 | **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## structure from motion
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[GeoMo: Geometry Is Enough for Camera-Motion Recognition](https://arxiv.org/abs/2612.41154v1)** | 2026-12-24 | 18 pages |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[VGGT-X: From Scalable 3D Foundation Model Inference to COLMAP-Free Gaussian Splatting](https://arxiv.org/abs/2509.25191v3)** | 2026-12-22 | Project Page: https://dekuliutesla.github.io/vggt-x.github.io/ |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
@@ -66,12 +72,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[WebSfM: photogrammetry in a browser tab](https://arxiv.org/abs/2612.31255v1)** | 2026-12-18 | 20 pages, 5 figures, 12 tables. Code: https://github.com/fdahle/websfm ; Live app: https://websfm.app/v/1.0.0/ |
 | **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## surface reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting](https://arxiv.org/abs/2612.38340v1)** | 2026-12-23 | Accepted at VISAPP 2027 |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
@@ -81,13 +88,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[R2-PolGS: High-Fidelity Polarimetric Splatting via Roughness-Guided Illumination and Residual-Progressive Densification](https://arxiv.org/abs/2612.31838v1)** | 2026-12-19 | AAAI2027 |
 | **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Ergodic Trajectory Optimization for Active Scene Reconstruction](https://arxiv.org/abs/2608.02304v4)** | 2026-12-17 | Added more baselines and updated the method |
 
 ## neural rendering
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering](https://arxiv.org/abs/2612.35623v1)** | 2026-12-21 |  |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
@@ -98,12 +105,16 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving](https://arxiv.org/abs/2612.29704v1)** | 2026-12-17 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## novel view synthesis
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Efficient Neural Radiance Fields for Interactive Free-viewpoint Video](https://arxiv.org/abs/2112.01517v4)** | 2026-12-24 | SIGGRAPH Asia 2022; Project page: https://zju3dv.github.io/enerf/ |
+| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v1)** | 2026-12-24 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
+| **[Diffusion-Based View Synthesis Revisited](https://arxiv.org/abs/2612.06207v3)** | 2026-12-23 | Project page: https://phai-lab.github.io/ViewNext/ |
 | **[WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1)** | 2026-12-23 | Project Page: https://world-verse.github.io |
 | **[NVComposer: Boosting Generative Novel View Synthesis with Multiple Sparse and Unposed Images](https://arxiv.org/abs/2412.03517v3)** | 2026-12-23 | Project Page: https://lg-li.github.io/project/nvcomposer |
 | **[Im4D: High-Fidelity and Real-Time Novel View Synthesis for Dynamic Scenes](https://arxiv.org/abs/2310.08585v2)** | 2026-12-23 | SIGGRAPH Asia 2023; Project page: https://zju3dv.github.io/im4d |
@@ -113,73 +124,70 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://arxiv.org/abs/2612.38455v1)** | 2026-12-23 | Project page: https://lhmd.top/zpressorpp/, Code: https://github.com/ziplab/ZPressor |
 | **[Painter's GS: Progressive Residual Learning for Gaussian Splatting](https://arxiv.org/abs/2612.37777v1)** | 2026-12-22 | 24 pages, 16 figures, 17 tables. Project page: https://jonggul2.github.io/painters-gs/ |
 | **[Flow Distillation Sampling: Regularizing 3D Gaussians with Pre-trained Matching Priors](https://arxiv.org/abs/2502.07615v2)** | 2026-12-22 | Accepted by ICLR 2025 |
-| **[VGGT-X: From Scalable 3D Foundation Model Inference to COLMAP-Free Gaussian Splatting](https://arxiv.org/abs/2509.25191v3)** | 2026-12-22 | Project Page: https://dekuliutesla.github.io/vggt-x.github.io/ |
-| **[Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](https://arxiv.org/abs/2612.21437v2)** | 2026-12-22 |  |
-| **[FeCoSplat: Feedback-Guided Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2609.33330v2)** | 2026-12-22 | Project page: https://eternity0126.github.io/FeCoSplat Code: https://github.com/eternity0126/FeCoSplat |
-| **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
-| **[MatrixSplat: Matrix-Parallel and Feature-Scalable 3D Gaussian Splatting Rendering on GPUs](https://arxiv.org/abs/2611.15153v2)** | 2026-12-21 | Accepted to NeurIPS 2026 |
-| **[VolSplat: Rethinking Feed-Forward 3D Gaussian Splatting with Voxel-Aligned Prediction](https://arxiv.org/abs/2509.19297v4)** | 2026-12-21 | ECCV 2026, Project Page: https://lhmd.top/volsplat, Code: https://github.com/ziplab/VolSplat |
 
 ## 3D Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1)** | 2026-12-23 | Project Page: https://world-verse.github.io |
-| **[EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS](https://arxiv.org/abs/2612.39566v1)** | 2026-12-23 | Project page: https://fhahlbohm.github.io/evil |
-| **[LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678v3)** | 2026-12-23 | 26 pages |
-| **[RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?](https://arxiv.org/abs/2612.36406v2)** | 2026-12-23 | 42 pages, 22 figures. The first five authors contributed equally. Updated author metadata only |
-| **[VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.38456v1)** | 2026-12-23 | Project page : https://wwwjjn.github.io/VCSplat-project_page/ |
-| **[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://arxiv.org/abs/2612.38455v1)** | 2026-12-23 | Project page: https://lhmd.top/zpressorpp/, Code: https://github.com/ziplab/ZPressor |
-| **[Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization](https://arxiv.org/abs/2612.37525v2)** | 2026-12-23 | Accepted at ICLR 2027. Project page at https://zizhuoli.github.io/ReCoLoc/ and code at https://github.com/ZizhuoLi/ReCoLoc |
-| **[LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](https://arxiv.org/abs/2610.04351v3)** | 2026-12-22 | Accepted at ICLR 2027. Project Page: https://sinanw.com/locosplat/ |
-| **[Painter's GS: Progressive Residual Learning for Gaussian Splatting](https://arxiv.org/abs/2612.37777v1)** | 2026-12-22 | 24 pages, 16 figures, 17 tables. Project page: https://jonggul2.github.io/painters-gs/ |
-| **[DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset](https://arxiv.org/abs/2612.37418v1)** | 2026-12-22 | 8 pages, 6 figures, 5 tables. Revised author version of the ACM Multimedia 2026 paper |
-| **[Flow Distillation Sampling: Regularizing 3D Gaussians with Pre-trained Matching Priors](https://arxiv.org/abs/2502.07615v2)** | 2026-12-22 | Accepted by ICLR 2025 |
-| **[3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis](https://arxiv.org/abs/2612.37198v1)** | 2026-12-22 |  |
-| **[SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting](https://arxiv.org/abs/2612.37051v1)** | 2026-12-22 |  |
-| **[EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition](https://arxiv.org/abs/2612.36877v1)** | 2026-12-22 |  |
-| **[OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting](https://arxiv.org/abs/2612.36625v1)** | 2026-12-22 | Accepted at ICLR2027. Project Page: https://filippobartolucci.github.io/onefield/ |
+| **[BlitzGS: City-Scale Gaussian Splatting at Lightning Speed](https://arxiv.org/abs/2605.13794v3)** | 2026-12-24 | AAAI27 Oral |
+| **[Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358v1)** | 2026-12-24 | Accepted to AAAI 2027. Extended version with technical appendix |
+| **[HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments](https://arxiv.org/abs/2608.12860v2)** | 2026-12-24 |  |
+| **[C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.41138v1)** | 2026-12-24 |  |
+| **[DIP-GS: Deep Image Prior For Gaussian Splatting Sparse View Recovery](https://arxiv.org/abs/2508.07372v2)** | 2026-12-24 |  |
+| **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948v1)** | 2026-12-24 | Accepted at AAAI 2027. Project page: https://vpx-ecnu.github.io/SplatWorlds-web |
+| **[EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550v2)** | 2026-12-24 |  |
+| **[Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864v1)** | 2026-12-24 | Project page: https://semantic-atdom.pages.dev/ |
+| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v1)** | 2026-12-24 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
+| **[Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs](https://arxiv.org/abs/2611.12319v2)** | 2026-12-24 | Code is available at https://github.com/junharyu/lachesis |
+| **[From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes](https://arxiv.org/abs/2509.17789v2)** | 2026-12-24 | 18 pages, 14 figures, 9 tables. Code and dataset: https://github.com/edhuang1/R-Splatting |
+| **[SONG: A Scenario-Driven Benchmark for Visual Social Navigation](https://arxiv.org/abs/2607.25219v2)** | 2026-12-23 |  |
 
 ## 3DGS
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[BlitzGS: City-Scale Gaussian Splatting at Lightning Speed](https://arxiv.org/abs/2605.13794v3)** | 2026-12-24 | AAAI27 Oral |
+| **[Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358v1)** | 2026-12-24 | Accepted to AAAI 2027. Extended version with technical appendix |
+| **[C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.41138v1)** | 2026-12-24 |  |
+| **[DIP-GS: Deep Image Prior For Gaussian Splatting Sparse View Recovery](https://arxiv.org/abs/2508.07372v2)** | 2026-12-24 |  |
+| **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948v1)** | 2026-12-24 | Accepted at AAAI 2027. Project page: https://vpx-ecnu.github.io/SplatWorlds-web |
+| **[Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864v1)** | 2026-12-24 | Project page: https://semantic-atdom.pages.dev/ |
+| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v1)** | 2026-12-24 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
+| **[Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs](https://arxiv.org/abs/2611.12319v2)** | 2026-12-24 | Code is available at https://github.com/junharyu/lachesis |
+| **[From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes](https://arxiv.org/abs/2509.17789v2)** | 2026-12-24 | 18 pages, 14 figures, 9 tables. Code and dataset: https://github.com/edhuang1/R-Splatting |
+| **[SONG: A Scenario-Driven Benchmark for Visual Social Navigation](https://arxiv.org/abs/2607.25219v2)** | 2026-12-23 |  |
+| **[SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction](https://arxiv.org/abs/2612.39900v1)** | 2026-12-23 |  |
 | **[WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1)** | 2026-12-23 | Project Page: https://world-verse.github.io |
-| **[EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS](https://arxiv.org/abs/2612.39566v1)** | 2026-12-23 | Project page: https://fhahlbohm.github.io/evil |
-| **[VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.38456v1)** | 2026-12-23 | Project page : https://wwwjjn.github.io/VCSplat-project_page/ |
-| **[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://arxiv.org/abs/2612.38455v1)** | 2026-12-23 | Project page: https://lhmd.top/zpressorpp/, Code: https://github.com/ziplab/ZPressor |
-| **[Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization](https://arxiv.org/abs/2612.37525v2)** | 2026-12-23 | Accepted at ICLR 2027. Project page at https://zizhuoli.github.io/ReCoLoc/ and code at https://github.com/ZizhuoLi/ReCoLoc |
-| **[LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](https://arxiv.org/abs/2610.04351v3)** | 2026-12-22 | Accepted at ICLR 2027. Project Page: https://sinanw.com/locosplat/ |
-| **[Painter's GS: Progressive Residual Learning for Gaussian Splatting](https://arxiv.org/abs/2612.37777v1)** | 2026-12-22 | 24 pages, 16 figures, 17 tables. Project page: https://jonggul2.github.io/painters-gs/ |
-| **[DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset](https://arxiv.org/abs/2612.37418v1)** | 2026-12-22 | 8 pages, 6 figures, 5 tables. Revised author version of the ACM Multimedia 2026 paper |
-| **[Flow Distillation Sampling: Regularizing 3D Gaussians with Pre-trained Matching Priors](https://arxiv.org/abs/2502.07615v2)** | 2026-12-22 | Accepted by ICLR 2025 |
-| **[LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking](https://arxiv.org/abs/2612.37273v1)** | 2026-12-22 | 28 pages |
-| **[3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis](https://arxiv.org/abs/2612.37198v1)** | 2026-12-22 |  |
-| **[EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition](https://arxiv.org/abs/2612.36877v1)** | 2026-12-22 |  |
-| **[OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting](https://arxiv.org/abs/2612.36625v1)** | 2026-12-22 | Accepted at ICLR2027. Project Page: https://filippobartolucci.github.io/onefield/ |
-| **[VGGT-X: From Scalable 3D Foundation Model Inference to COLMAP-Free Gaussian Splatting](https://arxiv.org/abs/2509.25191v3)** | 2026-12-22 | Project Page: https://dekuliutesla.github.io/vggt-x.github.io/ |
-| **[Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](https://arxiv.org/abs/2612.21437v2)** | 2026-12-22 |  |
 
 ## Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1)** | 2026-12-23 | Project Page: https://world-verse.github.io |
-| **[EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS](https://arxiv.org/abs/2612.39566v1)** | 2026-12-23 | Project page: https://fhahlbohm.github.io/evil |
-| **[S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes](https://arxiv.org/abs/2612.39461v1)** | 2026-12-23 | Accepted to AAAI 2027. 9 pages, 7 figures |
-| **[GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving](https://arxiv.org/abs/2612.38685v1)** | 2026-12-23 | 14 pages, 8 figures |
-| **[LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678v3)** | 2026-12-23 | 26 pages |
-| **[RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?](https://arxiv.org/abs/2612.36406v2)** | 2026-12-23 | 42 pages, 22 figures. The first five authors contributed equally. Updated author metadata only |
-| **[VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.38456v1)** | 2026-12-23 | Project page : https://wwwjjn.github.io/VCSplat-project_page/ |
-| **[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://arxiv.org/abs/2612.38455v1)** | 2026-12-23 | Project page: https://lhmd.top/zpressorpp/, Code: https://github.com/ziplab/ZPressor |
-| **[Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization](https://arxiv.org/abs/2612.37525v2)** | 2026-12-23 | Accepted at ICLR 2027. Project page at https://zizhuoli.github.io/ReCoLoc/ and code at https://github.com/ZizhuoLi/ReCoLoc |
-| **[SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting](https://arxiv.org/abs/2612.38340v1)** | 2026-12-23 | Accepted at VISAPP 2027 |
-| **[SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting](https://arxiv.org/abs/2612.38330v1)** | 2026-12-23 | Accepted to WACV 2027 |
-| **[4D-CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats](https://arxiv.org/abs/2612.38326v1)** | 2026-12-23 | Code: https://github.com/BocchiSlice/4D-CTBakeGS |
-| **[WorldOlympiad: Can Your World Model Survive a Triathlon?](https://arxiv.org/abs/2606.11129v3)** | 2026-12-23 | Project Page: https://alibaba-damo-academy.github.io/WorldOlympiad/, Code: https://github.com/alibaba-damo-academy/WorldOlympiad |
-| **[LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](https://arxiv.org/abs/2610.04351v3)** | 2026-12-22 | Accepted at ICLR 2027. Project Page: https://sinanw.com/locosplat/ |
-| **[Painter's GS: Progressive Residual Learning for Gaussian Splatting](https://arxiv.org/abs/2612.37777v1)** | 2026-12-22 | 24 pages, 16 figures, 17 tables. Project page: https://jonggul2.github.io/painters-gs/ |
+| **[BlitzGS: City-Scale Gaussian Splatting at Lightning Speed](https://arxiv.org/abs/2605.13794v3)** | 2026-12-24 | AAAI27 Oral |
+| **[Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358v1)** | 2026-12-24 | Accepted to AAAI 2027. Extended version with technical appendix |
+| **[HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments](https://arxiv.org/abs/2608.12860v2)** | 2026-12-24 |  |
+| **[C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.41138v1)** | 2026-12-24 |  |
+| **[HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/abs/2612.41122v1)** | 2026-12-24 |  |
+| **[DIP-GS: Deep Image Prior For Gaussian Splatting Sparse View Recovery](https://arxiv.org/abs/2508.07372v2)** | 2026-12-24 |  |
+| **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948v1)** | 2026-12-24 | Accepted at AAAI 2027. Project page: https://vpx-ecnu.github.io/SplatWorlds-web |
+| **[EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550v2)** | 2026-12-24 |  |
+| **[Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864v1)** | 2026-12-24 | Project page: https://semantic-atdom.pages.dev/ |
+| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v1)** | 2026-12-24 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
+| **[Compact and Unified Feed-Forward 4D Gaussian Splatting](https://arxiv.org/abs/2612.40687v1)** | 2026-12-24 |  |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
+| **[Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes](https://arxiv.org/abs/2612.40339v1)** | 2026-12-24 | 36 pages, including supplementary material |
 
 ## Gaussian rasterization
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -190,11 +198,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## Gaussian surface reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -204,11 +214,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## Gaussian pruning
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -218,11 +230,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## Gaussian compression
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -232,11 +246,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## Gaussian density control
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -246,11 +262,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## Gaussian importance
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -261,11 +279,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting](https://arxiv.org/abs/2612.30187v1)** | 2026-12-18 | Accepted at ICLR 2027 |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## Gaussian uncertainty
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -275,11 +295,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## feed-forward 3D reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy](https://arxiv.org/abs/2612.37408v1)** | 2026-12-22 | Accepted at ICLR 2027 |
 | **[Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.37177v1)** | 2026-12-22 |  |
 | **[VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction](https://arxiv.org/abs/2612.36944v1)** | 2026-12-22 | 17 pages, 15 figures, 7 tables, including supplementary material. Heyue Qian and Jinhao You contributed equally. Jinhao You and Junwei Li are the corresponding authors |
@@ -292,13 +314,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.32227v1)** | 2026-12-19 |  |
 | **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
 | **[ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2610.07883v3)** | 2026-12-18 | Accepted at ICLR 2027 |
-| **[WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758v1)** | 2026-12-18 | Project page: https://wang-pengfei.github.io/WorldMirror3_page/ |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 
 ## feed-forward Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -308,11 +330,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## pose-free 3D reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -322,11 +346,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## sparse-view Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -337,11 +363,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## large-scale Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting](https://arxiv.org/abs/2612.37051v1)** | 2026-12-22 |  |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
@@ -352,11 +380,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## outdoor Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -366,11 +396,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## dynamic Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
+| **[Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes](https://arxiv.org/abs/2612.40339v1)** | 2026-12-24 | 36 pages, including supplementary material |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.35100v1)** | 2026-12-21 |  |
 | **[DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.34987v1)** | 2026-12-21 |  |
@@ -381,13 +414,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression](https://arxiv.org/abs/2612.32499v1)** | 2026-12-19 | Accepted to ICLR 2027. Project page: https://sim233.github.io/ORDO-GS/ |
 | **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## Gaussian Splatting SLAM
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/abs/2612.41122v1)** | 2026-12-24 |  |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -397,13 +431,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
 | **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## relightable Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes](https://arxiv.org/abs/2612.39461v1)** | 2026-12-23 | Accepted to AAAI 2027. 9 pages, 7 figures |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
@@ -414,11 +448,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## semantic Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -428,11 +464,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## Gaussian Splatting editing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -442,11 +480,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## active view selection
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -456,11 +496,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## thermal 3D reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -470,11 +512,13 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
 
 ## infrared Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
+| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
@@ -484,4 +528,3 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 | **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
 | **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
-| **[Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words](https://arxiv.org/abs/2612.29266v1)** | 2026-12-17 | 16 pages, 4 tables |
