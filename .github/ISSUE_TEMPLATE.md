@@ -1,30 +1,33 @@
-# Latest 15 Papers - December 29, 2026
+# Latest 15 Papers - December 30, 2026
 
 Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstruction-DailyArXiv) for a better reading experience and more papers.
 
 ## 3D reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456v1)** | 2026-12-24 | homepage https://h-embodvis.github.io/Uspace/ , code https://github.com/H-EmbodVis/Uspace |
-| **[AutoRecon: Automated 3D Object Discovery and Reconstruction](https://arxiv.org/abs/2305.08810v2)** | 2026-12-24 | Accepted to CVPR 2023 (Highlight). Project page: https://zju3dv.github.io/autorecon v2: Corrected the mean Boundary IoU for AutoRecon on DTU in Table 3 from 0.877 to 0.708. The method ranking and conclusions are unchanged |
-| **[SpatialTrackerV2: 3D Point Tracking Made Easy](https://arxiv.org/abs/2507.12462v3)** | 2026-12-24 | International Conference on Computer Vision, ICCV 2025. Huggingface Demo: https://huggingface.co/spaces/Yuxihenry/SpatialTrackerV2, Code: https://github.com/henry123-boy/SpaTrackerV2; v3: Fixed 3 Table 1 means, aligned SceneTracker cols/highlights, grounded abstract gains &amp; 55.4x runtime, fixed Sec. 4.1 numbers, removed dangling depth-ablation text, fixed 5 citation keys &amp; comments |
-| **[AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping](https://arxiv.org/abs/2612.41073v1)** | 2026-12-24 |  |
-| **[SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos](https://arxiv.org/abs/2612.40950v1)** | 2026-12-24 | 14 pages, 8 figures |
-| **[PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.40650v1)** | 2026-12-24 |  |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
-| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
-| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
-| **[From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes](https://arxiv.org/abs/2509.17789v2)** | 2026-12-24 | 18 pages, 14 figures, 9 tables. Code and dataset: https://github.com/edhuang1/R-Splatting |
-| **[RISE: Reconstructing Interactive 3D Scene from a Single Image](https://arxiv.org/abs/2612.38588v1)** | 2026-12-23 | Accepted by SIGGRAPH Asia 2026 (Conference Papers). Project Page: https://katted8.github.io/RISE/ |
-| **[GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction](https://arxiv.org/abs/2612.38240v1)** | 2026-12-23 |  |
-| **[GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction](https://arxiv.org/abs/2612.22227v2)** | 2026-12-23 |  |
-| **[Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691v1)** | 2026-12-22 |  |
-| **[CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy](https://arxiv.org/abs/2612.37408v1)** | 2026-12-22 | Accepted at ICLR 2027 |
+| **[HorizonStream: Long-Horizon Attention for Streaming 3D Reconstruction](https://arxiv.org/abs/2605.23889v3)** | 2026-12-28 | Accepted to NeurIPS 2026 |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Learnable Multi-level Discrete Wavelet Transforms for 3D Gaussian Splatting Frequency Modulation](https://arxiv.org/abs/2602.14199v3)** | 2026-12-28 | Accepted to EUSIPCO 2026 |
+| **[SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos](https://arxiv.org/abs/2612.40950v2)** | 2026-12-28 | 14 pages, 8 figures |
+| **[Visual enhancement and 3D representation for underwater scenes: a review](https://arxiv.org/abs/2505.01869v3)** | 2026-12-28 |  |
+| **[HPR3D: Hierarchical Proxy Representation for High-Fidelity 3D Reconstruction and Controllable Editing](https://arxiv.org/abs/2507.11971v3)** | 2026-12-27 |  |
+| **[OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation](https://arxiv.org/abs/2612.42952v1)** | 2026-12-26 | 21 pages (8-page main paper, 1-page references, 12-page supplementary material), 9 figures, 19 tables. Theoretical analysis and physics-based simulations |
+| **[LNEM: Lunar Neural Elevation Model](https://arxiv.org/abs/2612.42683v1)** | 2026-12-26 | Published in CVPR 2026. Project page: https://viewlab-group.github.io/LNEM/ |
+| **[USCILab3D: A Large-scale, Long-term, Semantically Annotated Outdoor Dataset](https://arxiv.org/abs/2612.42499v1)** | 2026-12-26 | Published at NeurIPS 2024, Datasets and Benchmarks Track. 14 pages plus 7 pages of supplementary material. Updated dataset links |
+| **[SLALOM: Streaming Localization And Long-term Object Mapping from Video](https://arxiv.org/abs/2612.42257v1)** | 2026-12-25 | Scene Understanding, Localization, Detection, Streaming Inference |
+| **[TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://arxiv.org/abs/2612.42213v1)** | 2026-12-25 | Project page: https://ealicesora.github.io/TerraWeld/ |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[Seeing Across Skies and Streets: Feedforward 3D Reconstruction from Satellite, Drone, and Ground Images](https://arxiv.org/abs/2605.07978v2)** | 2026-12-25 |  |
+| **[Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting](https://arxiv.org/abs/2612.42018v1)** | 2026-12-25 | 6 pages, 6 figures, 2 tables. Accepted at IEEE VTC2027-Spring |
+| **[ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models](https://arxiv.org/abs/2612.42000v1)** | 2026-12-25 | 17 pages, 10 figures, 9 tables. Project page: https://wangpuyi.github.io/ProxyAnything-page/ Code: https://github.com/wangpuyi/ProxyAnything |
 
 ## 三维重建
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -32,15 +35,16 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## multi-view stereo
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Geometric quality assessment of 3D-printed concrete using structure from motion point clouds](https://arxiv.org/abs/2612.14292v2)** | 2026-12-26 |  |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning](https://arxiv.org/abs/2612.41688v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[DPG-MVS: Decoupled Plane-Graph Propagation for Aerial Multi-View Stereo](https://arxiv.org/abs/2612.36711v1)** | 2026-12-22 | Supplementary material included |
@@ -49,34 +53,35 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[3D Feature Interaction: How Local Cross-View Exchange Supports Voxel Reconstruction](https://arxiv.org/abs/2612.23774v2)** | 2026-12-19 |  |
-| **[WebSfM: photogrammetry in a browser tab](https://arxiv.org/abs/2612.31255v1)** | 2026-12-18 | 20 pages, 5 figures, 12 tables. Code: https://github.com/fdahle/websfm ; Live app: https://websfm.app/v/1.0.0/ |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 
 ## structure from motion
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Inferring Purpose from Visual Gaze](https://arxiv.org/abs/2612.45369v1)** | 2026-12-28 | 58 pages |
+| **[Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second](https://arxiv.org/abs/2612.45186v1)** | 2026-12-28 |  |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Geometric quality assessment of 3D-printed concrete using structure from motion point clouds](https://arxiv.org/abs/2612.14292v2)** | 2026-12-26 |  |
+| **[Learning to find printed layers in concrete point clouds](https://arxiv.org/abs/2612.14293v2)** | 2026-12-26 |  |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[GeoMo: Geometry Is Enough for Camera-Motion Recognition](https://arxiv.org/abs/2612.41154v1)** | 2026-12-24 | 18 pages |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[VGGT-X: From Scalable 3D Foundation Model Inference to COLMAP-Free Gaussian Splatting](https://arxiv.org/abs/2509.25191v3)** | 2026-12-22 | Project Page: https://dekuliutesla.github.io/vggt-x.github.io/ |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
-| **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
-| **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[Joint Global Camera Calibration and Gravity Refinement from Learned Priors](https://arxiv.org/abs/2612.33626v1)** | 2026-12-20 |  |
-| **[ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions](https://arxiv.org/abs/2612.33552v1)** | 2026-12-20 | Project page: https://xth430.github.io/zipp/ |
-| **[WebSfM: photogrammetry in a browser tab](https://arxiv.org/abs/2612.31255v1)** | 2026-12-18 | 20 pages, 5 figures, 12 tables. Code: https://github.com/fdahle/websfm ; Live app: https://websfm.app/v/1.0.0/ |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 
 ## surface reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[4DSurf: High-Fidelity Dynamic Scene Surface Reconstruction](https://arxiv.org/abs/2603.28064v3)** | 2026-12-28 | Accepted to CVPR 2026. Project Page: https://github.com/RyansLearning/4DSurf |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[HPR3D: Hierarchical Proxy Representation for High-Fidelity 3D Reconstruction and Controllable Editing](https://arxiv.org/abs/2507.11971v3)** | 2026-12-27 |  |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting](https://arxiv.org/abs/2612.38340v1)** | 2026-12-23 | Accepted at VISAPP 2027 |
@@ -85,107 +90,109 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[R2-PolGS: High-Fidelity Polarimetric Splatting via Roughness-Guided Illumination and Residual-Progressive Densification](https://arxiv.org/abs/2612.31838v1)** | 2026-12-19 | AAAI2027 |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 
 ## neural rendering
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[LaRenderer: Latent-Space Rendering for Physically-Based Scene Representation](https://arxiv.org/abs/2612.43142v1)** | 2026-12-27 |  |
+| **[MeshSuite: A Benchmark for Triangle and Mesh Splatting](https://arxiv.org/abs/2609.01306v7)** | 2026-12-27 |  |
+| **[RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion](https://arxiv.org/abs/2612.42936v1)** | 2026-12-26 | 11 pages, 4 figures, 6 tables. Project page: https://morris88826.github.io/RenderSync/ |
+| **[LNEM: Lunar Neural Elevation Model](https://arxiv.org/abs/2612.42683v1)** | 2026-12-26 | Published in CVPR 2026. Project page: https://viewlab-group.github.io/LNEM/ |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models](https://arxiv.org/abs/2612.42000v1)** | 2026-12-25 | 17 pages, 10 figures, 9 tables. Project page: https://wangpuyi.github.io/ProxyAnything-page/ Code: https://github.com/wangpuyi/ProxyAnything |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering](https://arxiv.org/abs/2612.35623v1)** | 2026-12-21 |  |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
-| **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
-| **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## novel view synthesis
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Efficient Neural Radiance Fields for Interactive Free-viewpoint Video](https://arxiv.org/abs/2112.01517v4)** | 2026-12-24 | SIGGRAPH Asia 2022; Project page: https://zju3dv.github.io/enerf/ |
-| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v1)** | 2026-12-24 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
-| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
-| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
-| **[Diffusion-Based View Synthesis Revisited](https://arxiv.org/abs/2612.06207v3)** | 2026-12-23 | Project page: https://phai-lab.github.io/ViewNext/ |
-| **[WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1)** | 2026-12-23 | Project Page: https://world-verse.github.io |
-| **[NVComposer: Boosting Generative Novel View Synthesis with Multiple Sparse and Unposed Images](https://arxiv.org/abs/2412.03517v3)** | 2026-12-23 | Project Page: https://lg-li.github.io/project/nvcomposer |
-| **[Im4D: High-Fidelity and Real-Time Novel View Synthesis for Dynamic Scenes](https://arxiv.org/abs/2310.08585v2)** | 2026-12-23 | SIGGRAPH Asia 2023; Project page: https://zju3dv.github.io/im4d |
-| **[PBSR: Pseudo-Burst Super-Resolution via Zero-Shot Novel View Synthesis](https://arxiv.org/abs/2610.41258v2)** | 2026-12-23 | Accepted for publication in New Generation Computing. 17 pages, 10 figures, 3 tables. Project page: https://toyotafrc.github.io/PBSR-Proj/ |
-| **[GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving](https://arxiv.org/abs/2612.38685v1)** | 2026-12-23 | 14 pages, 8 figures |
-| **[Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](https://arxiv.org/abs/2612.38632v1)** | 2026-12-23 | 21 pages, 10 figures, 10 tables. Project page, interactive supplement, code and models: https://facebookresearch.github.io/memor/ |
-| **[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://arxiv.org/abs/2612.38455v1)** | 2026-12-23 | Project page: https://lhmd.top/zpressorpp/, Code: https://github.com/ziplab/ZPressor |
-| **[Painter's GS: Progressive Residual Learning for Gaussian Splatting](https://arxiv.org/abs/2612.37777v1)** | 2026-12-22 | 24 pages, 16 figures, 17 tables. Project page: https://jonggul2.github.io/painters-gs/ |
-| **[Flow Distillation Sampling: Regularizing 3D Gaussians with Pre-trained Matching Priors](https://arxiv.org/abs/2502.07615v2)** | 2026-12-22 | Accepted by ICLR 2025 |
+| **[Extremely Sparse-View Computed Tomography from 2D Projections via Pose-Aware Diffusion Priors](https://arxiv.org/abs/2610.38319v2)** | 2026-12-28 | NeurIPS 2026 poster, github page: https://github.com/OvO1111/xSV-CT |
+| **[SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting](https://arxiv.org/abs/2612.44729v1)** | 2026-12-28 | Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27) |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485v2)** | 2026-12-28 | The authors have withdrawn this paper due to issues that require further verification |
+| **[Learnable Multi-level Discrete Wavelet Transforms for 3D Gaussian Splatting Frequency Modulation](https://arxiv.org/abs/2602.14199v3)** | 2026-12-28 | Accepted to EUSIPCO 2026 |
+| **[HiFiNVS: High-Fidelity Novel View Synthesis from Unposed Images](https://arxiv.org/abs/2612.44226v1)** | 2026-12-28 | Project page: https://zhangxin-cg.github.io/hifinvs/ |
+| **[LFPV2: Adaptive Light Field Primitive for Generalized Novel View Synthesis](https://arxiv.org/abs/2612.44141v1)** | 2026-12-28 |  |
+| **[Resolving Representation Ambiguity in Feedforward Novel View Synthesis Transformer via Semantic-Spatial Decoupling](https://arxiv.org/abs/2605.18599v4)** | 2026-12-27 | Accepted at NeurIPS 2026. Updated manuscript with revised method description and additional experiments. Project page: https://hangzay.github.io/ssd_lvsm/ |
+| **[PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams](https://arxiv.org/abs/2612.43588v1)** | 2026-12-27 | Accepted at AAAI 2027 (Main Technical Track). 9 pages, 5 figures, 3 tables. See https://willlan.github.io/PanoGS-SLAM/ for the project page |
+| **[TraNeRF: Fast Transmittance-Based Rendering of Neural Radiance Fields](https://arxiv.org/abs/2612.42674v1)** | 2026-12-26 |  |
+| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v2)** | 2026-12-26 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
+| **[Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields](https://arxiv.org/abs/2612.42598v1)** | 2026-12-26 |  |
+| **[FILVEN: Training-Free Sparse Stereo Matching and Layered Novel View Synthesis on a CPU](https://arxiv.org/abs/2612.42361v1)** | 2026-12-25 | 17 pages, 11 figures, 17 tables |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[Seam360GS: Seamless 360° Gaussian Splatting from Real-World Omnidirectional Images](https://arxiv.org/abs/2508.20080v2)** | 2026-12-25 | 10 pages main text, 4 figures, 4 tables, supplementary material included. Official code: https://github.com/chshin10/Seam360GS |
 
 ## 3D Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[BlitzGS: City-Scale Gaussian Splatting at Lightning Speed](https://arxiv.org/abs/2605.13794v3)** | 2026-12-24 | AAAI27 Oral |
-| **[Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358v1)** | 2026-12-24 | Accepted to AAAI 2027. Extended version with technical appendix |
-| **[HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments](https://arxiv.org/abs/2608.12860v2)** | 2026-12-24 |  |
-| **[C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.41138v1)** | 2026-12-24 |  |
-| **[DIP-GS: Deep Image Prior For Gaussian Splatting Sparse View Recovery](https://arxiv.org/abs/2508.07372v2)** | 2026-12-24 |  |
-| **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948v1)** | 2026-12-24 | Accepted at AAAI 2027. Project page: https://vpx-ecnu.github.io/SplatWorlds-web |
-| **[EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550v2)** | 2026-12-24 |  |
-| **[Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864v1)** | 2026-12-24 | Project page: https://semantic-atdom.pages.dev/ |
-| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v1)** | 2026-12-24 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
-| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
-| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
-| **[Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs](https://arxiv.org/abs/2611.12319v2)** | 2026-12-24 | Code is available at https://github.com/junharyu/lachesis |
-| **[From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes](https://arxiv.org/abs/2509.17789v2)** | 2026-12-24 | 18 pages, 14 figures, 9 tables. Code and dataset: https://github.com/edhuang1/R-Splatting |
-| **[SONG: A Scenario-Driven Benchmark for Visual Social Navigation](https://arxiv.org/abs/2607.25219v2)** | 2026-12-23 |  |
+| **[Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second](https://arxiv.org/abs/2612.45186v1)** | 2026-12-28 |  |
+| **[SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds](https://arxiv.org/abs/2612.45159v1)** | 2026-12-28 | 21 pages, 11 figures, including supplementary material |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[ZeroSplat: Generalized Referring Segmentation in 3D Gaussian Splatting](https://arxiv.org/abs/2607.18801v2)** | 2026-12-28 | Accepted to ECCV 2026 |
+| **[Learnable Multi-level Discrete Wavelet Transforms for 3D Gaussian Splatting Frequency Modulation](https://arxiv.org/abs/2602.14199v3)** | 2026-12-28 | Accepted to EUSIPCO 2026 |
+| **[Visual enhancement and 3D representation for underwater scenes: a review](https://arxiv.org/abs/2505.01869v3)** | 2026-12-28 |  |
+| **[Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864v2)** | 2026-12-28 | Project page: https://semantic-atdom.pages.dev/ v2: Updated author information and appendix formatting |
+| **[PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams](https://arxiv.org/abs/2612.43588v1)** | 2026-12-27 | Accepted at AAAI 2027 (Main Technical Track). 9 pages, 5 figures, 3 tables. See https://willlan.github.io/PanoGS-SLAM/ for the project page |
+| **[FlyMirage: A Fully Automated Generation Pipeline for Diverse and Scalable UAV Flight Data via Generative World Model](https://arxiv.org/abs/2605.19600v3)** | 2026-12-27 |  |
+| **[WaveletGaussian: Wavelet-domain Diffusion for Sparse-view 3D Gaussian Object Reconstruction](https://arxiv.org/abs/2509.19073v4)** | 2026-12-27 | Accepted to ICASSP 2026 |
+| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v2)** | 2026-12-26 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
+| **[MERIT-GS: Measured Rate Allocation over Importance Tiers for Post-Training 3D Gaussian Splatting Compression](https://arxiv.org/abs/2612.42563v1)** | 2026-12-26 | 15 pages, 10 figures, 11 tables |
+| **[AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes](https://arxiv.org/abs/2612.42302v1)** | 2026-12-25 |  |
+| **[AGE: Agentic Gaussian Editing in 3D Scenarios](https://arxiv.org/abs/2612.42191v1)** | 2026-12-25 | ECCV 2026 |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
 
 ## 3DGS
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[BlitzGS: City-Scale Gaussian Splatting at Lightning Speed](https://arxiv.org/abs/2605.13794v3)** | 2026-12-24 | AAAI27 Oral |
-| **[Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358v1)** | 2026-12-24 | Accepted to AAAI 2027. Extended version with technical appendix |
-| **[C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.41138v1)** | 2026-12-24 |  |
-| **[DIP-GS: Deep Image Prior For Gaussian Splatting Sparse View Recovery](https://arxiv.org/abs/2508.07372v2)** | 2026-12-24 |  |
-| **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948v1)** | 2026-12-24 | Accepted at AAAI 2027. Project page: https://vpx-ecnu.github.io/SplatWorlds-web |
-| **[Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864v1)** | 2026-12-24 | Project page: https://semantic-atdom.pages.dev/ |
-| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v1)** | 2026-12-24 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
-| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
-| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
-| **[Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs](https://arxiv.org/abs/2611.12319v2)** | 2026-12-24 | Code is available at https://github.com/junharyu/lachesis |
-| **[From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes](https://arxiv.org/abs/2509.17789v2)** | 2026-12-24 | 18 pages, 14 figures, 9 tables. Code and dataset: https://github.com/edhuang1/R-Splatting |
-| **[SONG: A Scenario-Driven Benchmark for Visual Social Navigation](https://arxiv.org/abs/2607.25219v2)** | 2026-12-23 |  |
-| **[SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction](https://arxiv.org/abs/2612.39900v1)** | 2026-12-23 |  |
-| **[WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1)** | 2026-12-23 | Project Page: https://world-verse.github.io |
+| **[SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds](https://arxiv.org/abs/2612.45159v1)** | 2026-12-28 | 21 pages, 11 figures, including supplementary material |
+| **[PanoFix: Scaffold-Conditioned Restoration for Poisson-Rendered Panoramas](https://arxiv.org/abs/2612.44574v1)** | 2026-12-28 | Accepted at AAAI 2027 |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[ZeroSplat: Generalized Referring Segmentation in 3D Gaussian Splatting](https://arxiv.org/abs/2607.18801v2)** | 2026-12-28 | Accepted to ECCV 2026 |
+| **[Learnable Multi-level Discrete Wavelet Transforms for 3D Gaussian Splatting Frequency Modulation](https://arxiv.org/abs/2602.14199v3)** | 2026-12-28 | Accepted to EUSIPCO 2026 |
+| **[Visual enhancement and 3D representation for underwater scenes: a review](https://arxiv.org/abs/2505.01869v3)** | 2026-12-28 |  |
+| **[Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864v2)** | 2026-12-28 | Project page: https://semantic-atdom.pages.dev/ v2: Updated author information and appendix formatting |
+| **[PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams](https://arxiv.org/abs/2612.43588v1)** | 2026-12-27 | Accepted at AAAI 2027 (Main Technical Track). 9 pages, 5 figures, 3 tables. See https://willlan.github.io/PanoGS-SLAM/ for the project page |
+| **[FlyMirage: A Fully Automated Generation Pipeline for Diverse and Scalable UAV Flight Data via Generative World Model](https://arxiv.org/abs/2605.19600v3)** | 2026-12-27 |  |
+| **[WaveletGaussian: Wavelet-domain Diffusion for Sparse-view 3D Gaussian Object Reconstruction](https://arxiv.org/abs/2509.19073v4)** | 2026-12-27 | Accepted to ICASSP 2026 |
+| **[OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation](https://arxiv.org/abs/2612.42952v1)** | 2026-12-26 | 21 pages (8-page main paper, 1-page references, 12-page supplementary material), 9 figures, 19 tables. Theoretical analysis and physics-based simulations |
+| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v2)** | 2026-12-26 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
+| **[MERIT-GS: Measured Rate Allocation over Importance Tiers for Post-Training 3D Gaussian Splatting Compression](https://arxiv.org/abs/2612.42563v1)** | 2026-12-26 | 15 pages, 10 figures, 11 tables |
+| **[AGE: Agentic Gaussian Editing in 3D Scenarios](https://arxiv.org/abs/2612.42191v1)** | 2026-12-25 | ECCV 2026 |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
 
 ## Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[BlitzGS: City-Scale Gaussian Splatting at Lightning Speed](https://arxiv.org/abs/2605.13794v3)** | 2026-12-24 | AAAI27 Oral |
-| **[Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358v1)** | 2026-12-24 | Accepted to AAAI 2027. Extended version with technical appendix |
-| **[HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments](https://arxiv.org/abs/2608.12860v2)** | 2026-12-24 |  |
-| **[C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.41138v1)** | 2026-12-24 |  |
-| **[HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/abs/2612.41122v1)** | 2026-12-24 |  |
-| **[DIP-GS: Deep Image Prior For Gaussian Splatting Sparse View Recovery](https://arxiv.org/abs/2508.07372v2)** | 2026-12-24 |  |
-| **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948v1)** | 2026-12-24 | Accepted at AAAI 2027. Project page: https://vpx-ecnu.github.io/SplatWorlds-web |
-| **[EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550v2)** | 2026-12-24 |  |
-| **[Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864v1)** | 2026-12-24 | Project page: https://semantic-atdom.pages.dev/ |
-| **[Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857v1)** | 2026-12-24 | 3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables |
-| **[Compact and Unified Feed-Forward 4D Gaussian Splatting](https://arxiv.org/abs/2612.40687v1)** | 2026-12-24 |  |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
-| **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
-| **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
-| **[Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes](https://arxiv.org/abs/2612.40339v1)** | 2026-12-24 | 36 pages, including supplementary material |
+| **[VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos](https://arxiv.org/abs/2612.45341v1)** | 2026-12-28 |  |
+| **[Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second](https://arxiv.org/abs/2612.45186v1)** | 2026-12-28 |  |
+| **[SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds](https://arxiv.org/abs/2612.45159v1)** | 2026-12-28 | 21 pages, 11 figures, including supplementary material |
+| **[4DSurf: High-Fidelity Dynamic Scene Surface Reconstruction](https://arxiv.org/abs/2603.28064v3)** | 2026-12-28 | Accepted to CVPR 2026. Project Page: https://github.com/RyansLearning/4DSurf |
+| **[SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting](https://arxiv.org/abs/2612.44729v1)** | 2026-12-28 | Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27) |
+| **[TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting](https://arxiv.org/abs/2612.44502v1)** | 2026-12-28 | Accepted at WACV 2027. Project page: https://stefanmschulz.github.io/TAC-4DGS_webpage/ |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485v2)** | 2026-12-28 | The authors have withdrawn this paper due to issues that require further verification |
+| **[ZeroSplat: Generalized Referring Segmentation in 3D Gaussian Splatting](https://arxiv.org/abs/2607.18801v2)** | 2026-12-28 | Accepted to ECCV 2026 |
+| **[Learnable Multi-level Discrete Wavelet Transforms for 3D Gaussian Splatting Frequency Modulation](https://arxiv.org/abs/2602.14199v3)** | 2026-12-28 | Accepted to EUSIPCO 2026 |
+| **[Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering](https://arxiv.org/abs/2612.30011v2)** | 2026-12-28 | Accepted to ICLR 2027. 10 pages main text, 31 pages total. Code and weights: https://github.com/BinCVER/Flash4DGS |
+| **[Visual enhancement and 3D representation for underwater scenes: a review](https://arxiv.org/abs/2505.01869v3)** | 2026-12-28 |  |
+| **[Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864v2)** | 2026-12-28 | Project page: https://semantic-atdom.pages.dev/ v2: Updated author information and appendix formatting |
+| **[Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction](https://arxiv.org/abs/2612.44019v1)** | 2026-12-27 | WACV 2027 |
+| **[PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams](https://arxiv.org/abs/2612.43588v1)** | 2026-12-27 | Accepted at AAAI 2027 (Main Technical Track). 9 pages, 5 figures, 3 tables. See https://willlan.github.io/PanoGS-SLAM/ for the project page |
 
 ## Gaussian rasterization
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -193,16 +200,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[GeoTexGS: Geometry-Anchored Textured Gaussian Splatting for Cinematic Medical Visualization](https://arxiv.org/abs/2612.32084v1)** | 2026-12-19 | Accepted in AAAI 27 |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## Gaussian surface reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -210,15 +215,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## Gaussian pruning
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -226,15 +230,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## Gaussian compression
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -242,15 +245,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## Gaussian density control
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -258,15 +260,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## Gaussian importance
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -274,16 +275,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting](https://arxiv.org/abs/2612.30187v1)** | 2026-12-18 | Accepted at ICLR 2027 |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## Gaussian uncertainty
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -291,15 +290,17 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## feed-forward 3D reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[SLALOM: Streaming Localization And Long-term Object Mapping from Video](https://arxiv.org/abs/2612.42257v1)** | 2026-12-25 | Scene Understanding, Localization, Detection, Streaming Inference |
+| **[TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://arxiv.org/abs/2612.42213v1)** | 2026-12-25 | Project page: https://ealicesora.github.io/TerraWeld/ |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.41763v1)** | 2026-12-25 | 5 pages, 2 figures, 4 tables |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy](https://arxiv.org/abs/2612.37408v1)** | 2026-12-22 | Accepted at ICLR 2027 |
@@ -308,17 +309,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
-| **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
-| **[GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers](https://arxiv.org/abs/2612.33895v1)** | 2026-12-21 |  |
-| **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.32227v1)** | 2026-12-19 |  |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2610.07883v3)** | 2026-12-18 | Accepted at ICLR 2027 |
 
 ## feed-forward Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -326,15 +324,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## pose-free 3D reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -342,15 +339,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## sparse-view Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -358,33 +354,30 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[Dropping Anchor and Spherical Harmonics for Sparse-view Gaussian Splatting](https://arxiv.org/abs/2602.20933v2)** | 2026-12-19 | Accepted by CVPR 2026; Project Website: https://sk-fun.top/DropAnSH-GS/ |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## large-scale Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting](https://arxiv.org/abs/2612.37051v2)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
-| **[SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting](https://arxiv.org/abs/2612.37051v1)** | 2026-12-22 |  |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## outdoor Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -392,15 +385,15 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## dynamic Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[MoDGS: Dynamic Gaussian Splatting from Casually-captured Monocular Videos with Depth Priors](https://arxiv.org/abs/2406.00434v5)** | 2026-12-27 | Accepted as a poster at ICLR 2025. 27 pages, 17 figures. Project page: https://modgs.github.io. See Revision History in the Sec. B |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes](https://arxiv.org/abs/2612.40339v1)** | 2026-12-24 | 36 pages, including supplementary material |
@@ -411,15 +404,15 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression](https://arxiv.org/abs/2612.32499v1)** | 2026-12-19 | Accepted to ICLR 2027. Project page: https://sim233.github.io/ORDO-GS/ |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 
 ## Gaussian Splatting SLAM
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/abs/2612.41122v1)** | 2026-12-24 |  |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -429,13 +422,15 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera](https://arxiv.org/abs/2612.33696v1)** | 2026-12-20 |  |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
 
 ## relightable Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AEGIR: Modeling Area Emitters for Indoor Inverse Rendering using Gaussian Splatting](https://arxiv.org/abs/2606.28635v3)** | 2026-12-25 | Accepted at ICLR 2027 - Project page: https://mshawkysabae.github.io/projects/aegir |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes](https://arxiv.org/abs/2612.39461v1)** | 2026-12-23 | Accepted to AAAI 2027. 9 pages, 7 figures |
@@ -444,31 +439,30 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## semantic Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
+| **[COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding](https://arxiv.org/abs/2612.43200v1)** | 2026-12-23 | 37 pages, 10 figures, 16 tables, including appendices |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
 | **[PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields](https://arxiv.org/abs/2612.34669v1)** | 2026-12-21 |  |
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## Gaussian Splatting editing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -476,15 +470,15 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## active view selection
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[MedSegHarness: A Harness for Direct and Interactive Cardiac Segmentation with Slice and Phase Context](https://arxiv.org/abs/2612.09594v2)** | 2026-12-26 |  |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -492,15 +486,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## thermal 3D reconstruction
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -508,15 +501,14 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
 
 ## infrared Gaussian Splatting
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v3)** | 2026-12-24 | 146 pages. v3: exact value on all large king boards and tori; value on the triangular grid up to one stack for all n, exactly for n = 3, 4 mod 8, n &gt;= 91; narrow hexagonal parallelograms; several computer proofs replaced by proofs by hand; a conjecture of v2 corrected; ancillary data updated |
+| **[How many stacks? Total acquisition on five planar lattices](https://arxiv.org/abs/2612.32412v4)** | 2026-12-28 | 184 pages. v4: new chapter on the Cairo pentagonal tiling (degree 5); hexagonal parallelograms of width 5 and of sizes 8x11, 9x9, 9x10, 9x17, 10x16; triangular cylinders of heights 5, 7 and 9; short exhaustive proof for the 5x26 and 5x29 rectangles; corrections; ancillary data updated |
+| **[Exposure aware Progressive Optimization Method for Infrared and Visible Image Fusion](https://arxiv.org/abs/2603.16130v7)** | 2026-12-25 |  |
+| **[AMScale-D Technical Report](https://arxiv.org/abs/2612.41739v1)** | 2026-12-25 |  |
+| **[Upper Bounds, Bracket Ceilings, and the Four-Layer Forcing Hierarchy for Hales--Jewett Numbers: $\mathrm{HJ}(4,2)\le 67$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 36$, $κ_{\mathrm{sym}}(4,2)\le 17$, and $\mathrm{HJ}(3,r)&lt;r^{2^r}$](https://arxiv.org/abs/2612.00469v2)** | 2026-12-24 | 41 pages; major v2 revision unifying F_2-forcing cohomology and bracket ceilings: SAT-free HJ(4,2)&lt;=67, kappa_all(4,2)&lt;=33, HJ_sym(4,2)&lt;=36, pure-kernel Lean 4 kappa_sym(4,2)&lt;=17, Heisenberg H_3(F_2) escape, CHJ_sym(3,3)=8, and HJ_sym^pm(3,3)&lt;=144; 7 Init-only Lean 4.35.0 modules and 12 verifiers in anc/ (Zenodo DOI 10.5281/zenodo.25433158) |
 | **[Leave-One-Out Testing by Betting](https://arxiv.org/abs/2612.40567v1)** | 2026-12-24 |  |
 | **[A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016v2)** | 2026-12-24 | Accepted to ICLR25. Corrected the institutional affiliation on the title page |
 | **[A Gaussian lower bound construction for the sum-difference constant](https://arxiv.org/abs/2612.36044v1)** | 2026-12-22 | 12 pages |
@@ -524,7 +516,3 @@ Please check the [GitHub repository](https://github.com/Kumikoooooo/3D-Reconstru
 | **[JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2605.18404v3)** | 2026-12-21 | 18 pages; 17 figures. Corrected two peak GPU memory values in Section 5.6 to match Figure 9. All conclusions remain unchanged |
 | **[Fewer Multiplications for Truncated Binary Polynomial Products: New Bilinear Upper Bounds with Lean Certificates](https://arxiv.org/abs/2612.34217v1)** | 2026-12-21 | 8 pages. Submitted to IEEE Transactions on Computers |
 | **[Quantum and Classical Independence Testing in Hellinger Distance and Mutual Information](https://arxiv.org/abs/2612.33670v1)** | 2026-12-20 | 47 pages main text, 5 pages of appendices |
-| **[On abelian periodicity of purely morphic words](https://arxiv.org/abs/2605.30306v2)** | 2026-12-18 |  |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Measuring LLM Agent Defenses by Layer: GDA Measurement and an Envelope-Layer Attack-Defense Model](https://arxiv.org/abs/2610.00392v3)** | 2026-12-18 |  |
-| **[The Envelope Layer: An Underestimated Surface of LLM Agent Defense](https://arxiv.org/abs/2610.37415v3)** | 2026-12-18 |  |
